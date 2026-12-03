@@ -14,3 +14,4 @@ Autor: Ricardo Gadieo Bobadilla Gabriel
 |2.|Conexiones Remotas para Bases de Datos SQL| Crear y administrar usuarios y privilegios para conexiones desde internet o redes locales|60 |🟢 Conlcuida|
 |3.|Manipulación de Datos en Conexiones Remotas a Bases de Datos Relacionales| Crear Procedimientos Almacenados, Funciones, Tablas Derivada, Importación de Datos en el Contexto de E-Commerce |?? | 🟡En pogreso|
 |4.|Examen Práctico Instalación de Postgre y MySQL en un VPS| Instalar, Configurar, Desplegar y Simular datos en los Servicios de Bases de Datos Relacionales Remotas|100 | 🟡 En progreso|
+
