@@ -5,6 +5,7 @@
 | Recurso | Descripción | Enlace |
 |---|---|---|
 | Diccionario de datos | Tablas, atributos, definiciones SQL, identificadores, claves, índices y restricciones. | [Abrir diccionario](diccionario.html) |
+| Diccionario EER — respaldo 12 | Modelo EER interactivo, relaciones entre tablas y resumen de inserciones del respaldo 12. | <a href="backups/diccionario_eer_respaldo12.html" target="_blank" rel="noopener noreferrer">Abrir en una pestaña nueva</a> |
 | Respaldo de referencia | Fuente SQL utilizada para esta documentación. | [Abrir respaldo10.sql](backups/respaldo10.sql) |
 
 ## Descripción
@@ -90,8 +91,11 @@ Pactic4/
 ├── README.md
 ├── diccionario.html
 ├── backups/
+│   ├── diccionario_eer_respaldo12.html
 │   ├── respaldo09.sql
-│   └── respaldo10.sql
+│   ├── respaldo10.sql
+│   ├── respaldo11.sql
+│   └── respaldo12.sql
 ├── queries/
 │   ├── casos_practica04_db_test.sql
 │   ├── creacion_configuracion_usuarios_remtos.sql
@@ -100,4 +104,4 @@ Pactic4/
     └── remote_users_privileges_creation.sql
 ```
 
-El diccionario y este README se basan en `respaldo10.sql`. Actualízalos cuando cambie esa fuente para mantener sus cifras y definiciones sincronizadas.
+El diccionario principal y este README se basan en `respaldo10.sql`. El diccionario EER adicional se generó a partir de `respaldo12.sql`. Actualiza cada documento cuando cambie su fuente para mantener las cifras y definiciones sincronizadas.
