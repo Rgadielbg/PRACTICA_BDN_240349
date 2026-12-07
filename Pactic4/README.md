@@ -5,7 +5,7 @@
 | Recurso | Descripción | Enlace |
 |---|---|---|
 | Diccionario de datos | Tablas, atributos, definiciones SQL, identificadores, claves, índices y restricciones. | [Abrir diccionario](diccionario.html) |
-| Diccionario EER — respaldo 12 | Modelo EER interactivo, relaciones entre tablas y resumen de inserciones del respaldo 12. | <a href="backups/diccionario_eer_respaldo12.html" target="_blank" rel="noopener noreferrer">Abrir en una pestaña nueva</a> |
+| Diccionario EER — respaldo 12 | Modelo EER interactivo, relaciones entre tablas y resumen de inserciones del respaldo 12. | <a href="https://rgadielbg.github.io/PRACTICA_BDN_240349/Pactic4/backups/diccionario_eer_respaldo12.html" target="_blank" rel="noopener noreferrer">Ver diccionario interactivo</a> |
 | Respaldo de referencia | Fuente SQL utilizada para esta documentación. | [Abrir respaldo10.sql](backups/respaldo10.sql) |
 
 ## Descripción
