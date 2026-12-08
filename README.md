@@ -8,7 +8,7 @@ Autor: Ricardo Gadieo Bobadilla Gabriel
 
 ### Línea de tiempo
 
-[Abrir la línea de tiempo](https://rgadielbg.github.io/PRACTICA_BDN_240349/)
+[Abrir la línea de tiempo](https://rgadielbg.github.io/PRACTICA_BDN_240349/Next26/)
 
 ###  Tabla de Prácticas de la Materia
 
