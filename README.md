@@ -6,6 +6,10 @@ Periodo: Septiembre - Diciembre 2026
 Autor: Ricardo Gadieo Bobadilla Gabriel 
 --- 
 
+### Línea de tiempo
+
+[Abrir la línea de tiempo](https://rgadielbg.github.io/PRACTICA_BDN_240349/)
+
 ###  Tabla de Prácticas de la Materia
 
 |No.| Nombre | Descripción | Potenciador | Estatus |
